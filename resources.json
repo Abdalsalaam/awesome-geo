@@ -247,6 +247,11 @@
           "description": "Free scan for AI-search readiness across structure, entities, schema, and trust signals."
         },
         {
+          "name": "AgentMint AI Visibility Workbench",
+          "url": "https://agentmint.net/tools/ai-visibility-workbench/",
+          "description": "Free browser checker for pasted page HTML, robots.txt, and llms.txt that returns a heuristic score and fix list, and generates llms.txt, JSON-LD, and AI crawler robots rules; no account required; it reads pasted source and does not fetch live URLs."
+        },
+        {
           "name": "AIclicks GEO Visibility Checker",
           "url": "https://aiclicks.io/tools/ai-visibility-checker",
           "description": "Free GEO audit for checking brand and domain visibility signals."
